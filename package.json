@@ -1,0 +1,24 @@
+﻿{
+  "name": "smart-student-task-management-system",
+  "version": "1.0.0",
+  "description": "Full Stack MERN Smart Student Task Management System - MCA CA-3 Academic Project",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "npm run seed --prefix backend",
+    "test:backend": "npm run test --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "generate:report": "node generateReport.js"
+  },
+  "keywords": [
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "node",
+    "tailwind",
+    "mca",
+    "student-productivity"
+  ],
+  "author": "MCA Full Stack Assessment",
+  "license": "MIT"
+}
