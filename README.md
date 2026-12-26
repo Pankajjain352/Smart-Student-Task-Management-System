@@ -1,5 +1,5 @@
 ﻿# Smart Student Task Management System
-### MCA Full Stack Web Development (CA-3 Academic Assessment)
+# MCA Full Stack Web Development 
 
 A modern, responsive, and secure full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application engineered specifically for university students to plan academic tasks, track semester deadlines, prioritize coursework, and monitor completion metrics.
 
